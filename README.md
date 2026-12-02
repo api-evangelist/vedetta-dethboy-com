@@ -64,5 +64,106 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Vedetta is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://vedetta.dethboy.com
+Vedetta provides korra.finance pay‑per‑call market intelligence for AI agents, offering descriptive research and data feeds on demand. It accepts USDC payments on Base and Solana networks and positions itself as a non‑financial‑advice resource for developers integrating market insights into AI applications.
+
+**Areas:** Company · AI · Market-Intelligence · Pay-Per-Call · Data-Feeds
+
+## Vedetta on APIs.io
+
+Everything profiled for Vedetta is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vedetta-dethboy-com/](https://apis.io/providers/vedetta-dethboy-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Vedetta x402 API](https://apis.io/apis/vedetta-dethboy-com/vedetta-x402-api/) — Pay‑per‑call market intelligence API for AI agents, offering routes for track records, data feeds and analyst queries.
+- [Vedetta x402 Gateway Api API](https://apis.io/apis/vedetta-dethboy-com/vedetta-x402-gateway-api-api/) — Vedetta — pay-per-call market intelligence for AI agents, based on Korra (korra.finance). 23 routes = 1 FREE + 22 x402-paid. Start FREE with…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vedetta Dethboy Com Context](https://apis.io/jsonld/vedetta-dethboy-com/vedetta-dethboy-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vedetta API Rules](https://apis.io/rules/vedetta-dethboy-com/vedetta-dethboy-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vedetta Domain Security](https://apis.io/security/vedetta-dethboy-com/vedetta-dethboy-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vedetta.dethboy.com)
+- [Documentation](https://vedetta.dethboy.com/openapi.json)
+- [API reference](https://vedetta.dethboy.com/llms.txt)
+- [Pricing](https://vedetta.dethboy.com/#pricing)
+
+## API Evangelist rating
+
+**Kin Score 31.3** — thin · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 47.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 8.5 |
+
+**Agent readiness 28.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 4.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vedetta-dethboy-com/](https://apis.io/providers/vedetta-dethboy-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vedetta: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vedetta-dethboy-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
