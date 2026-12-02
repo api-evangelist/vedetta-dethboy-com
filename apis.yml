@@ -1,0 +1,27 @@
+aid: vedetta-dethboy-com
+name: Vedetta
+description: 'Vedetta is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/vedetta-dethboy-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-02'
+modified: '2026-12-02'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://vedetta.dethboy.com
+- type: Documentation
+  url: https://vedetta.dethboy.com/openapi.json
+x-submission-notes: Vedetta x402 pay-per-call market intelligence; OpenAPI
+x-submission-probe: ROOT 200 105551B; NONSENSE 404 22B; DOCS 200 30983B
